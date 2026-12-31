@@ -37,7 +37,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.5.4",
-    "concurrently": "^8.0.1",
+    "concurrently": "^10.1.0",
     "cross-env": "^10.1.0",
     "electron": "^43.1.1",
     "electron-builder": "^25.0.0",
